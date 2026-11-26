@@ -6,6 +6,8 @@ mod lizenzanzeige;
 mod qm_cli;
 mod qm_content;
 mod schluessel;
+#[cfg(not(target_os = "macos"))]
+mod updates_aus;
 
 use serde::Serialize;
 
@@ -64,6 +66,41 @@ fn lizenz_ueberblick() -> lizenzanzeige::LicenseOverview {
     lizenzanzeige::ueberblick()
 }
 
+type Handler = Box<dyn Fn(tauri::ipc::Invoke) -> bool + Send + Sync + 'static>;
+
+/// macOS: signed private update channel (unchanged).
+#[cfg(target_os = "macos")]
+fn handler() -> Handler {
+    Box::new(tauri::generate_handler![
+        app_info,
+        rules_list,
+        rules_read,
+        vorlagen_list,
+        vorlagen_read,
+        checkliste_demo,
+        lizenz_ueberblick,
+        updates::update_status,
+        updates::update_pruefen,
+        updates::update_installieren
+    ])
+}
+
+/// Windows/Linux: same command names, updates report "not set up".
+#[cfg(not(target_os = "macos"))]
+fn handler() -> Handler {
+    Box::new(tauri::generate_handler![
+        app_info,
+        rules_list,
+        rules_read,
+        vorlagen_list,
+        vorlagen_read,
+        checkliste_demo,
+        lizenz_ueberblick,
+        updates_aus::update_status,
+        updates_aus::update_pruefen,
+        updates_aus::update_installieren
+    ])
+}
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
@@ -74,18 +111,7 @@ pub fn run() {
             cortex_start::beim_start(app.handle())?;
             Ok(())
         })
-        .invoke_handler(tauri::generate_handler![
-            app_info,
-            rules_list,
-            rules_read,
-            vorlagen_list,
-            vorlagen_read,
-            checkliste_demo,
-            lizenz_ueberblick,
-            updates::update_status,
-        updates::update_pruefen,
-        updates::update_installieren
-        ])
+        .invoke_handler(handler())
         .run(tauri::generate_context!())
         .expect("Cortex QM konnte nicht starten");
 }
