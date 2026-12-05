@@ -12,7 +12,7 @@ Native Tauri-2-Einzelapp für `cortex-qm` auf Zweig `einzelapp-20261022`, Market
 | `cortex-app-core` | Pfadabhängigkeit in `app/src-tauri/Cargo.toml` | Andock-Manifest, signierte Lizenzprüfung (öffentlicher Schlüssel zur Build-Zeit) |
 | UI | `app/src/` | QM-Regelwerk (`rules/`), Phase-B-Vorlagen (`dokumente/`, `arbeitsdateien/` per Manifest), Demo-Checkliste via `cortex_qm` CLI |
 | Design | `app/src/themes.css`, `theme.ts` | **Praxis 2025** (Default) und **Cyberpunk** (`cyber-dark`) umschaltbar |
-| Marketplace | `marketplace/app.json` + `icon.png` / `icon-qr.png` | Katalog-Metadaten für den Cortex-Marketplace |
+| Marketplace | `marketplace/app.json` + `icon.png` | Katalog-Metadaten für den Cortex-Marketplace |
 | Lizenz-Stub | `app/schluessel/lizenz-oeffentlich.txt` | Ed25519-Öffentlichkeit (wie Nexus Marketplace); keine Zahlung, Freischaltung über signierte `lizenz.json` |
 | Updater-Stub | `tauri-plugin-updater` + Platzhalter-Feed in `tauri.conf.json` | Manuelle Prüfung im UI; Artefakt-Signierung aus (Codex/Beglaubigung offen) |
 
@@ -50,7 +50,7 @@ cd app/src-tauri && cargo test
 - **Tracker- und Kommentar-Werkzeuge** in der UI (CLI vorhanden, noch ohne Datei-Dialog und Tenant-Pfadwahl).
 - **Nexus-Brücke** (Cargo-Feature wie App-Template) — nicht aktiviert.
 - **CI** (GitHub Actions, drei OS) — folgt Marketplace-Welle.
-- Symbol **Sanexio-QR**: `marketplace/icon-qr.png` ist vorerst dieselbe Rastergrafik wie `icon.png`; dedizierte QR-Markenvariante durch Design/Codex.
+- Symbol: eigene Cortex-Bildmarke in `marketplace/icon.png`. Kein QR-Code-Motiv in App-Icons; Altsets sind mit Hash-Journal unter `_TRASH/ICONQR1` erhalten.
 
 ## Referenzen
 

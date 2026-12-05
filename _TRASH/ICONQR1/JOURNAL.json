@@ -1,0 +1,50 @@
+[
+  {
+    "source": "app/src-tauri/icons/128x128.png",
+    "archive": "_TRASH/ICONQR1/app/src-tauri/icons/128x128.png",
+    "sha256": "b3ca7a100b1bf3c472fdcea0d08e396041d74a6006a554cae7776581cbefd971",
+    "bytes": 2404
+  },
+  {
+    "source": "app/src-tauri/icons/128x128@2x.png",
+    "archive": "_TRASH/ICONQR1/app/src-tauri/icons/128x128@2x.png",
+    "sha256": "224148059fb6ebc76b33433c584eceeb5e7c1f81aa8553e24bd049743260812b",
+    "bytes": 4258
+  },
+  {
+    "source": "app/src-tauri/icons/32x32.png",
+    "archive": "_TRASH/ICONQR1/app/src-tauri/icons/32x32.png",
+    "sha256": "1ea0933809bfbb3ccc3687cc18bf5b0dcb55d2e961477dfa896da894dd67557e",
+    "bytes": 898
+  },
+  {
+    "source": "app/src-tauri/icons/icon.icns",
+    "archive": "_TRASH/ICONQR1/app/src-tauri/icons/icon.icns",
+    "sha256": "c82223eb7e249c8ec41d314c3b9b3e949b2a41328da1cc3f5926fd7bef1d71dc",
+    "bytes": 53632
+  },
+  {
+    "source": "app/src-tauri/icons/icon.ico",
+    "archive": "_TRASH/ICONQR1/app/src-tauri/icons/icon.ico",
+    "sha256": "989798bc8c39a976123d3412d3943888429993102db982825960ee37957f6719",
+    "bytes": 39172
+  },
+  {
+    "source": "app/src-tauri/icons/icon.png",
+    "archive": "_TRASH/ICONQR1/app/src-tauri/icons/icon.png",
+    "sha256": "26452c11108b1690d6a9a686cdaacac1bf4e3e73e3a21c4e0a373af0711444cf",
+    "bytes": 8998
+  },
+  {
+    "source": "marketplace/icon-qr.png",
+    "archive": "_TRASH/ICONQR1/marketplace/icon-qr.png",
+    "sha256": "26452c11108b1690d6a9a686cdaacac1bf4e3e73e3a21c4e0a373af0711444cf",
+    "bytes": 8998
+  },
+  {
+    "source": "marketplace/icon.png",
+    "archive": "_TRASH/ICONQR1/marketplace/icon.png",
+    "sha256": "26452c11108b1690d6a9a686cdaacac1bf4e3e73e3a21c4e0a373af0711444cf",
+    "bytes": 8998
+  }
+]

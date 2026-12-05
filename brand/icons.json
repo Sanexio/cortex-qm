@@ -1,0 +1,15 @@
+{
+  "project": "cortex-qm",
+  "groups": [
+    {
+      "directory": "app/src-tauri/icons",
+      "symbol": "cortex-qm",
+      "pngs": {
+        "icon.png": 512,
+        "128x128.png": 128,
+        "32x32.png": 32,
+        "128x128@2x.png": 256
+      }
+    }
+  ]
+}

@@ -7,7 +7,6 @@
   "bundle_id": "de.sanexio.cortex-qm",
   "klasse": "K0",
   "symbol": "icon.png",
-  "symbol_qr": "icon-qr.png",
   "plattformen": [
     "macos",
     "windows",
